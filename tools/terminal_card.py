@@ -162,7 +162,7 @@ def render(theme, s, art):
     W, LH, CW = 1000, 21, 8.4   # width, line height, approx char width at 14px
     ax, ix, top = 28, 360, 78
     info = [
-        ("title", f"ujwal@sarastra"),
+        ("title", "Ujwal Kulal"),
         ("rule", ""),
         ("kv", "Role", "AI/ML Engineer"),
         ("kv", "Focus", "Speech AI, Indic NLP, LLM platforms"),
@@ -186,9 +186,9 @@ def render(theme, s, art):
         kind = item[0]
         delay = f"animation-delay:{0.35 + i * 0.09:.2f}s"
         if kind == "title":
-            lines.append(f'<text x="{ix}" y="{y}" class="l" style="{delay}"><tspan fill="{t["key"]}" font-weight="700">ujwal</tspan><tspan fill="{t["fg"]}">@</tspan><tspan fill="{t["acc"]}" font-weight="700">sarastra</tspan></text>')
+            lines.append(f'<text x="{ix}" y="{y}" class="l" style="{delay}"><tspan fill="{t["key"]}" font-weight="700">Ujwal</tspan><tspan fill="{t["acc"]}" font-weight="700"> Kulal</tspan></text>')
         elif kind == "rule":
-            lines.append(f'<text x="{ix}" y="{y}" class="l" fill="{t["dim"]}" style="{delay}">{"─" * 14}</text>')
+            lines.append(f'<text x="{ix}" y="{y}" class="l" fill="{t["dim"]}" style="{delay}">{"─" * 11}</text>')
         elif kind == "gap":
             y += LH * 0.55
             continue
@@ -233,7 +233,7 @@ def render(theme, s, art):
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="14" fill="{t["bg"]}" stroke="{t["border"]}"/>
 <path d="M.5 14.5a14 14 0 0 1 14-14h{W-29}a14 14 0 0 1 14 14V40H.5z" fill="{t["bar"]}"/>
 <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
-<text x="{W/2}" y="25" text-anchor="middle" class="bar">ujwal@sarastra: ~ — neofetch</text>
+<text x="{W/2}" y="25" text-anchor="middle" class="bar">Ujwal Kulal — neofetch</text>
 <text x="{W-20}" y="25" text-anchor="end" class="bar">updated {stamp}</text>
 {art_svg}
 {"".join(lines)}

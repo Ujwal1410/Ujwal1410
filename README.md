@@ -27,7 +27,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ujwal1410/Ujwal1410/output/terminal-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ujwal1410/Ujwal1410/output/terminal-light.svg"/>
-    <img width="100%" alt="ujwal@sarastra neofetch: AI/ML Engineer. Focus: Speech AI, Indic NLP, LLM platforms. Live GitHub stats, updated daily." src="https://raw.githubusercontent.com/Ujwal1410/Ujwal1410/output/terminal-dark.svg"/>
+    <img width="100%" alt="Ujwal Kulal neofetch: AI/ML Engineer. Focus: Speech AI, Indic NLP, LLM platforms. Live GitHub stats, updated daily." src="https://raw.githubusercontent.com/Ujwal1410/Ujwal1410/output/terminal-dark.svg"/>
   </picture>
 </p>
 
