@@ -86,7 +86,7 @@ CHIP = {
     "Express": "#e5e7eb", "PyTorch": "#ee4c2c", "Hugging Face": "#ffd21e", "React": "#61dafb",
     "Ollama": "#e5e7eb", "Tailwind": "#06b6d4", "Framer Motion": "#bb4bff", "Whisper": "#a78bfa",
     "Row-Level Security": "#4169e1", "Federated Learning": "#f472b6", "SHAP / LIME": "#facc15",
-    "Grad-CAM": "#f97316", "IndicTrans2": "#22d3ee",
+    "Grad-CAM": "#f97316", "IndicTrans2": "#22d3ee", "YOLOv8": "#a78bfa", "ESP32": "#e7352c", "MQTT": "#660066", "LSTM": "#f472b6",
 }
 
 
@@ -159,6 +159,9 @@ CARDS = [
     ("kannada-voice", "🗣️", "Kannada Voice Banking", "AI / SPEECH · SARASTRA LABS",
      "Speak a banking question in Kannada and get a spoken Kannada answer: speech-to-text, translation, intent, text-to-speech.",
      ["Whisper", "IndicTrans2", "PyTorch", "Hugging Face"], (CYAN, VIOLET)),
+    ("smart-iot", "🏭", "Smart Industry IoT", "AI + IOT · SARASTRA LABS",
+     "Camera PPE and fall detection, ESP32 gas and temperature sensors, and an LSTM that predicts workplace risk live.",
+     ["YOLOv8", "ESP32", "MQTT", "LSTM", "Next.js"], ("#facc15", CYAN)),
     ("iomt-xai", "🔐", "IoMT XAI", "RESEARCH · COMING SOON",
      "Explainable intrusion and insider-threat detection for smart healthcare: Transformers on CIC-IoMT2024 with explanations.",
      ["PyTorch", "Federated Learning", "SHAP / LIME", "FastAPI"], (PINK, VIOLET)),

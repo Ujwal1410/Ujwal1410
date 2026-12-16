@@ -68,6 +68,12 @@
   <br/><sub>🤝 with <a href="https://github.com/sarastralabs"><img src="https://github.com/sarastralabs.png?size=48" width="20" height="20" alt="sarastralabs"/> Sarastra Labs</a> · <a href="https://github.com/Ujwal1410/bank_assistant">repo ↗</a></sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center">
+  <a href="https://github.com/sarastralabs/smart_industry_iot"><img src="assets/card-smart-iot.svg" width="50%" alt="Smart Industry IoT Safety System"/></a>
+  <br/><sub>🤝 with <a href="https://github.com/sarastralabs"><img src="https://github.com/sarastralabs.png?size=48" width="20" height="20" alt="sarastralabs"/> Sarastra Labs</a> · <a href="https://github.com/sarastralabs/smart_industry_iot">repo ↗</a></sub>
+</td>
+</tr>
 </table>
 
 ## 🔬 Research
