@@ -11,7 +11,6 @@
 <p align="center">
   <a href="https://ujwal-portfolio-ecru.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://sarastralabs.com"><img src="https://img.shields.io/badge/Sarastra%20Labs-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="Sarastra Labs"/></a>
-  <a href="https://github.com/sarastralabs"><img src="https://img.shields.io/badge/@sarastralabs-DB2777?style=for-the-badge&logo=github&logoColor=white" alt="Sarastra Labs on GitHub"/></a>
 </p>
 
 <br/>
