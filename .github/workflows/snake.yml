@@ -1,4 +1,4 @@
-name: Contribution snake
+name: Profile assets (snake + terminal card)
 
 on:
   schedule:
@@ -11,9 +11,11 @@ permissions:
   contents: write
 
 jobs:
-  snake:
+  build:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v7
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -21,12 +23,26 @@ jobs:
             dist/github-snake.svg?color_snake=#0ea5e9
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#38bdf8
 
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Terminal card
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: |
+          pip install --quiet pillow
+          mkdir -p out
+          cp dist/*.svg out/
+          python tools/terminal_card.py out
+
       - name: Push to output branch
         run: |
-          mkdir out && cp dist/*.svg out/ && cd out
+          cd out
           git init -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -m "Update contribution snake"
+          git commit -m "Update profile assets"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" output

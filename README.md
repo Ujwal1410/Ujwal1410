@@ -23,6 +23,14 @@
   <img src="assets/bento-stack.svg" width="100%" alt="Stack: Python, PyTorch, Hugging Face, scikit-learn, OpenCV, Whisper, FastAPI, Flask, Node.js, Express, Go, Java, TypeScript, React, Next.js, Tailwind, Three.js, MongoDB, PostgreSQL, Redis, AWS, Google Cloud, Docker, Nginx, Prometheus, GitHub Actions"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ujwal1410/Ujwal1410/output/terminal-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ujwal1410/Ujwal1410/output/terminal-light.svg"/>
+    <img width="100%" alt="ujwal@sarastra neofetch: AI/ML Engineer. Focus: Speech AI, Indic NLP, LLM platforms. Live GitHub stats, updated daily." src="https://raw.githubusercontent.com/Ujwal1410/Ujwal1410/output/terminal-dark.svg"/>
+  </picture>
+</p>
+
 <br/>
 
 ## 🚀 Building at Sarastra Labs
