@@ -166,7 +166,7 @@ def render(theme, s, art):
         ("rule", ""),
         ("kv", "Role", "AI/ML Engineer"),
         ("kv", "Focus", "Speech AI, Indic NLP, LLM platforms"),
-        ("kv", "Building", "Products @ Sarastra Labs"),
+        ("kv", "Building", "Voice AI and LLM platforms"),
         ("kv", "Research", "Explainable AI for IoMT security"),
         ("kv", "Uptime", uptime(s["created"])),
         ("gap",),

@@ -237,7 +237,7 @@ def bento_about():
   <text class="p fade" x="36" y="218" style="animation-delay:.34s">from raw audio to apps used by real businesses.</text>
   <text class="m fade" x="36" y="262" style="animation-delay:.45s">&gt; open to collaboration<tspan class="cur">_</tspan></text>
   {wave}''')
-    items = [("🚀", "Shipping products at Sarastra Labs"), ("🔬", "IoMT XAI research"), ("🗣️", "Kannada voice AI")]
+    items = [("🧠", "Self-hosted LLM platforms"), ("🔬", "IoMT XAI research"), ("🗣️", "Kannada voice AI")]
     li = "".join(
         f'<text class="it fade" x="{rx+30}" y="{128 + i*46}" style="animation-delay:{.2+i*.12:.2f}s">{e}  {escape(t)}</text>'
         for i, (e, t) in enumerate(items)

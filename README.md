@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Ujwal1410">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=640&lines=I+build+voice+AI+that+speaks+Kannada+%F0%9F%97%A3%EF%B8%8F;Shipping+products+at+Sarastra+Labs+%F0%9F%9A%80;Private+LLMs%2C+multi-tenant+SaaS%2C+real+users;Explainable+ML+for+healthcare+security+%F0%9F%94%90" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=640&lines=I+build+voice+AI+that+speaks+Kannada+%F0%9F%97%A3%EF%B8%8F;From+model+to+product%2C+end+to+end+%E2%9A%99%EF%B8%8F;Private+LLMs%2C+multi-tenant+SaaS%2C+real+users;Explainable+ML+for+healthcare+security+%F0%9F%94%90" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 <br/>
 
 <p align="center">
-  <img src="assets/bento-about.svg" width="100%" alt="About: AI/ML engineer working on speech, Indic NLP and LLM platforms. Now: shipping products at Sarastra Labs, IoMT XAI research, Kannada voice AI."/>
+  <img src="assets/bento-about.svg" width="100%" alt="About: AI/ML engineer working on speech, Indic NLP and LLM platforms. Now: self-hosted LLM platforms, IoMT XAI research, Kannada voice AI."/>
 </p>
 <p align="center">
   <img src="assets/bento-stack.svg" width="100%" alt="Stack: Python, PyTorch, Hugging Face, scikit-learn, OpenCV, Whisper, FastAPI, Flask, Node.js, Express, Go, Java, TypeScript, React, Next.js, Tailwind, Three.js, MongoDB, PostgreSQL, Redis, AWS, Google Cloud, Docker, Nginx, Prometheus, GitHub Actions"/>
@@ -33,9 +33,9 @@
 
 <br/>
 
-## 🚀 Building at Sarastra Labs
+## 🚀 Featured projects
 
-<p><sub>Team projects I work on with <a href="https://github.com/sarastralabs">Sarastra Labs</a> and <a href="https://github.com/taksha-products">Taksha Products</a>.</sub></p>
+<p><sub>Collaborations with <a href="https://github.com/sarastralabs">Sarastra Labs</a> and <a href="https://github.com/taksha-products">Taksha Products</a>.</sub></p>
 
 <table>
 <tr>
