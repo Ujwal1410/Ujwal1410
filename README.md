@@ -9,44 +9,21 @@
 </p>
 
 <p align="center">
-  <a href="https://ujwal-portfolio-ecru.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://sarastralabs.com"><img src="https://img.shields.io/badge/Sarastra%20Labs-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="Sarastra Labs"/></a>
+  <a href="https://ujwal-portfolio-ecru.vercel.app"><img src="assets/pill-portfolio.svg" height="48" alt="Portfolio"/></a>
+  &nbsp;
+  <a href="https://sarastralabs.com"><img src="assets/pill-sarastra.svg" height="48" alt="Sarastra Labs"/></a>
 </p>
 
 <br/>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="wave"/> About me
+<p align="center">
+  <img src="assets/bento-about.svg" width="100%" alt="About: AI/ML engineer working on speech, Indic NLP and LLM platforms. Now: shipping products at Sarastra Labs, IoMT XAI research, Kannada voice AI."/>
+</p>
+<p align="center">
+  <img src="assets/bento-stack.svg" width="100%" alt="Stack: Python, PyTorch, Hugging Face, scikit-learn, OpenCV, Whisper, FastAPI, Flask, Node.js, Express, Go, Java, TypeScript, React, Next.js, Tailwind, Three.js, MongoDB, PostgreSQL, Redis, AWS, Google Cloud, Docker, Nginx, Prometheus, GitHub Actions"/>
+</p>
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
-```python
-class Ujwal:
-    role     = "AI/ML Engineer"
-    builds   = ["Speech AI", "Indic NLP",
-                "LLM platforms", "SaaS"]
-    shipping = "Products @ Sarastra Labs"
-    research = "Explainable AI for IoMT"
-    motto    = "Raw audio → deployed app"
-```
-
-</td>
-<td width="45%" valign="top">
-
-**🎯 What I do**
-- 🗣️ Voice pipelines for Kannada: STT → MT → NLU → TTS
-- 🧠 Self-hosted LLM services and RAG
-- 🏗️ Multi-tenant products used by real businesses
-- 🔐 Explainable ML for security
-
-**⚡ Currently**
-- Building at **Sarastra Labs**
-- Finishing **IoMT XAI** research
-
-</td>
-</tr>
-</table>
+<br/>
 
 ## 🚀 Building at Sarastra Labs
 
@@ -92,16 +69,6 @@ class Ujwal:
 <td width="50%" align="center"><img src="assets/card-iomt-xai.svg" width="100%" alt="IoMT XAI"/></td>
 <td width="50%" align="center"><img src="assets/card-patravaidya.svg" width="100%" alt="PatraVaidya"/></td>
 </tr>
-</table>
-
-## 🛠️ Tech stack
-
-<table>
-<tr><td><b>🤖 AI / ML</b></td><td><img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,opencv&theme=dark" height="40"/></td></tr>
-<tr><td><b>⚙️ Backend</b></td><td><img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,go,java&theme=dark" height="40"/></td></tr>
-<tr><td><b>🎨 Frontend</b></td><td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs&theme=dark" height="40"/></td></tr>
-<tr><td><b>🗄️ Data</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,postgres,redis&theme=dark" height="40"/></td></tr>
-<tr><td><b>☁️ Cloud &amp; DevOps</b></td><td><img src="https://skillicons.dev/icons?i=aws,gcp,docker,nginx,prometheus,githubactions,linux,git,vercel&theme=dark" height="40"/></td></tr>
 </table>
 
 ## 📊 GitHub activity

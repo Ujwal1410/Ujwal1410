@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<defs>
+  <linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1122"/><stop offset="1" stop-color="#121a33"/></linearGradient>
+  <radialGradient id="aA"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  <radialGradient id="bA"><stop offset="0" stop-color="#a78bfa" stop-opacity=".4"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sA" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity=".9"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".06"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".9"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <clipPath id="cA"><rect x="0" y="0" width="770" height="300" rx="22"/></clipPath>
+  <linearGradient id="bgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1122"/><stop offset="1" stop-color="#121a33"/></linearGradient>
+  <radialGradient id="aB"><stop offset="0" stop-color="#a78bfa" stop-opacity=".45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  <radialGradient id="bB"><stop offset="0" stop-color="#f472b6" stop-opacity=".4"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sB" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#a78bfa" stop-opacity=".9"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".06"/><stop offset="1" stop-color="#f472b6" stop-opacity=".9"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <clipPath id="cB"><rect x="786" y="0" width="414" height="300" rx="22"/></clipPath>
+  <linearGradient id="wavB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+</defs>
+<style>
+  .blobA { animation: dA 11s ease-in-out infinite alternate; }
+  .blobB { animation: dB 13s ease-in-out infinite alternate; }
+  @keyframes dA { to { transform: translate(60px, 25px) scale(1.08); } }
+  @keyframes dB { to { transform: translate(-70px, -20px) scale(1.12); } }
+  .lbl { font: 700 12px 'Fira Code', 'JetBrains Mono', Consolas, monospace; letter-spacing: 3px; fill: #94a3b8; }
+  .h { font: 800 34px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: -.5px; }
+  .p { font: 400 17px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #b6c2d6; }
+  .m { font: 500 15px 'Fira Code', 'JetBrains Mono', Consolas, monospace; fill: #22d3ee; }
+  .it { font: 500 17px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+  .ck { font: 600 13px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+  .gl { font: 700 12px 'Fira Code', 'JetBrains Mono', Consolas, monospace; letter-spacing: 2px; }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .live { animation: ping 1.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes ping { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(3.2); opacity: 0; } }
+  .fade { animation: fin .9s cubic-bezier(.2,.8,.2,1) both; }
+  @keyframes fin { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .wv { transform-box: fill-box; transform-origin: 50% 50%; animation: wv ease-in-out infinite alternate; }
+  @keyframes wv { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+  .orb { animation: spin 18s linear infinite; transform-origin: 1160px 40px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+<g clip-path="url(#cA)">
+  <rect x="0" y="0" width="770" height="300" fill="url(#bgA)"/>
+  <ellipse class="blobA" cx="154.0" cy="75.0" rx="346.5" ry="210.0" fill="url(#aA)"/>
+  <ellipse class="blobB" cx="654.5" cy="255.0" rx="308.0" ry="195.0" fill="url(#bA)"/>
+  
+  <text class="lbl fade" x="36" y="50">ABOUT</text>
+  <text class="h fade" x="36" y="104" style="animation-delay:.1s">Building AI that speaks</text>
+  <text class="h fade" x="36" y="146" style="animation-delay:.18s">your language.</text>
+  <text class="p fade" x="36" y="192" style="animation-delay:.28s">AI/ML engineer working on speech, Indic NLP and LLM platforms,</text>
+  <text class="p fade" x="36" y="218" style="animation-delay:.34s">from raw audio to apps used by real businesses.</text>
+  <text class="m fade" x="36" y="262" style="animation-delay:.45s">&gt; open to collaboration<tspan class="cur">_</tspan></text>
+  <rect class="wv" x="560" y="221.9" width="5" height="8.2" rx="2.5" fill="url(#wavB)" style="animation-duration:0.89s;animation-delay:-0.54s"/><rect class="wv" x="569" y="221.2" width="5" height="9.5" rx="2.5" fill="url(#wavB)" style="animation-duration:1.00s;animation-delay:-0.60s"/><rect class="wv" x="578" y="219.9" width="5" height="12.2" rx="2.5" fill="url(#wavB)" style="animation-duration:1.20s;animation-delay:-0.07s"/><rect class="wv" x="587" y="218.1" width="5" height="15.8" rx="2.5" fill="url(#wavB)" style="animation-duration:0.71s;animation-delay:-0.84s"/><rect class="wv" x="596" y="215.9" width="5" height="20.2" rx="2.5" fill="url(#wavB)" style="animation-duration:0.91s;animation-delay:-0.23s"/><rect class="wv" x="605" y="213.5" width="5" height="25.0" rx="2.5" fill="url(#wavB)" style="animation-duration:1.50s;animation-delay:-0.47s"/><rect class="wv" x="614" y="211.1" width="5" height="29.8" rx="2.5" fill="url(#wavB)" style="animation-duration:1.37s;animation-delay:-0.48s"/><rect class="wv" x="623" y="208.9" width="5" height="34.2" rx="2.5" fill="url(#wavB)" style="animation-duration:1.21s;animation-delay:-0.15s"/><rect class="wv" x="632" y="207.1" width="5" height="37.8" rx="2.5" fill="url(#wavB)" style="animation-duration:1.21s;animation-delay:-0.87s"/><rect class="wv" x="641" y="205.8" width="5" height="40.5" rx="2.5" fill="url(#wavB)" style="animation-duration:1.12s;animation-delay:-0.74s"/><rect class="wv" x="650" y="205.1" width="5" height="41.8" rx="2.5" fill="url(#wavB)" style="animation-duration:1.24s;animation-delay:-0.06s"/><rect class="wv" x="659" y="205.1" width="5" height="41.8" rx="2.5" fill="url(#wavB)" style="animation-duration:1.31s;animation-delay:-0.59s"/><rect class="wv" x="668" y="205.8" width="5" height="40.5" rx="2.5" fill="url(#wavB)" style="animation-duration:0.94s;animation-delay:-0.03s"/><rect class="wv" x="677" y="207.1" width="5" height="37.8" rx="2.5" fill="url(#wavB)" style="animation-duration:1.39s;animation-delay:-0.47s"/><rect class="wv" x="686" y="208.9" width="5" height="34.2" rx="2.5" fill="url(#wavB)" style="animation-duration:1.28s;animation-delay:-0.88s"/><rect class="wv" x="695" y="211.1" width="5" height="29.8" rx="2.5" fill="url(#wavB)" style="animation-duration:1.27s;animation-delay:-0.92s"/><rect class="wv" x="704" y="213.5" width="5" height="25.0" rx="2.5" fill="url(#wavB)" style="animation-duration:1.02s;animation-delay:-0.80s"/><rect class="wv" x="713" y="215.9" width="5" height="20.2" rx="2.5" fill="url(#wavB)" style="animation-duration:1.06s;animation-delay:-0.94s"/><rect class="wv" x="722" y="218.1" width="5" height="15.8" rx="2.5" fill="url(#wavB)" style="animation-duration:1.40s;animation-delay:-0.10s"/><rect class="wv" x="731" y="219.9" width="5" height="12.2" rx="2.5" fill="url(#wavB)" style="animation-duration:0.81s;animation-delay:-0.22s"/><rect class="wv" x="740" y="221.2" width="5" height="9.5" rx="2.5" fill="url(#wavB)" style="animation-duration:1.47s;animation-delay:-0.44s"/><rect class="wv" x="749" y="221.9" width="5" height="8.2" rx="2.5" fill="url(#wavB)" style="animation-duration:1.20s;animation-delay:-0.30s"/>
+</g>
+<rect x="0.75" y="0.75" width="768.5" height="298.5" rx="22" fill="none" stroke="url(#sA)" stroke-width="1.5"/>
+<g clip-path="url(#cB)">
+  <rect x="786" y="0" width="414" height="300" fill="url(#bgB)"/>
+  <ellipse class="blobA" cx="868.8" cy="75.0" rx="186.3" ry="210.0" fill="url(#aB)"/>
+  <ellipse class="blobB" cx="1137.9" cy="255.0" rx="165.60000000000002" ry="195.0" fill="url(#bB)"/>
+  
+  <g class="orb"><circle cx="1160" cy="40" r="90" fill="none" stroke="#a78bfa" stroke-opacity=".25" stroke-dasharray="4 10"/>
+  <circle cx="1250" cy="40" r="5" fill="#f472b6"/></g>
+  <text class="lbl fade" x="816" y="50">NOW</text>
+  <circle class="live" cx="878" cy="45.5" r="4.5" fill="#4ade80"/><circle cx="878" cy="45.5" r="4.5" fill="#4ade80"/>
+  <text class="lbl" x="890" y="50" style="fill:#4ade80">LIVE</text>
+  <text class="it fade" x="816" y="128" style="animation-delay:0.20s">🚀  Shipping products at Sarastra Labs</text><text class="it fade" x="816" y="174" style="animation-delay:0.32s">🔬  IoMT XAI research</text><text class="it fade" x="816" y="220" style="animation-delay:0.44s">🗣️  Kannada voice AI</text>
+</g>
+<rect x="786.75" y="0.75" width="412.5" height="298.5" rx="22" fill="none" stroke="url(#sB)" stroke-width="1.5"/>
+</svg>

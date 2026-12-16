@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 56" width="230" height="56">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="5s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<style>.t { font: 700 17px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #fff; letter-spacing: .3px; } .gy { font: 20px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; }</style>
+<rect x="1" y="1" width="228" height="54" rx="27.0" fill="#0b1122"/>
+<rect x="1" y="1" width="228" height="54" rx="27.0" fill="url(#g)" fill-opacity=".22"/>
+<rect x="1" y="1" width="228" height="54" rx="27.0" fill="none" stroke="url(#g)" stroke-width="2"/>
+<text class="gy" x="30" y="36">🚀</text><text class="t" x="64" y="35">Sarastra Labs</text>
+<text class="t" x="196" y="35" style="fill:#f472b6">↗</text>
+</svg>
