@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1224"/><stop offset="1" stop-color="#121a33"/></linearGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#f472b6" stop-opacity=".15"/><stop offset="1" stop-color="#22d3ee"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/><stop offset=".6" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .t { font: 700 26px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #f8fafc; }
+  .tag { font: 700 11px 'Fira Code', 'JetBrains Mono', Consolas, monospace; fill: #22d3ee; letter-spacing: 1.6px; }
+  .d { font: 400 15.5px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #a8b3c7; animation: in .8s both; }
+  .c { font: 600 12.5px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+  .e { font: 30px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  .glow { animation: pulse 4s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .45; } }
+  @keyframes in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+</style>
+<rect x="1.5" y="1.5" width="557" height="257" rx="18" fill="url(#bg)"/>
+<rect class="glow" x="1.5" y="1.5" width="557" height="257" rx="18" fill="url(#gl)"/>
+<rect x="1.5" y="1.5" width="557" height="257" rx="18" fill="none" stroke="url(#bd)" stroke-width="2"/>
+<text class="e" x="30" y="66">🏫</text>
+<text class="t" x="78" y="64">School Management</text>
+<text class="tag" x="32" y="98">COLLABORATION · TAKSHA PRODUCTS</text>
+<text class="d" x="32" y="132" style="animation-delay:0.15s">School management system with a Next.js frontend and a</text><text class="d" x="32" y="156" style="animation-delay:0.23s">hardened, rate-limited Express API. Live in production.</text>
+<g transform="translate(32,206)"><rect width="79" height="28" rx="14" fill="#e5e7eb" fill-opacity=".12" stroke="#e5e7eb" stroke-opacity=".45"/><circle cx="14" cy="14" r="4" fill="#e5e7eb"/><text class="c" x="24" y="19">Next.js</text></g><g transform="translate(119,206)"><rect width="79" height="28" rx="14" fill="#e5e7eb" fill-opacity=".12" stroke="#e5e7eb" stroke-opacity=".45"/><circle cx="14" cy="14" r="4" fill="#e5e7eb"/><text class="c" x="24" y="19">Express</text></g><g transform="translate(206,206)"><rect width="79" height="28" rx="14" fill="#47a248" fill-opacity=".12" stroke="#47a248" stroke-opacity=".45"/><circle cx="14" cy="14" r="4" fill="#47a248"/><text class="c" x="24" y="19">MongoDB</text></g><g transform="translate(294,206)"><rect width="64" height="28" rx="14" fill="#dc382d" fill-opacity=".12" stroke="#dc382d" stroke-opacity=".45"/><circle cx="14" cy="14" r="4" fill="#dc382d"/><text class="c" x="24" y="19">Redis</text></g>
+</svg>

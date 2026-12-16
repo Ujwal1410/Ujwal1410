@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1224"/><stop offset="1" stop-color="#121a33"/></linearGradient>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa" stop-opacity=".15"/><stop offset="1" stop-color="#22d3ee"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/><stop offset=".6" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+  .t { font: 700 26px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #f8fafc; }
+  .tag { font: 700 11px 'Fira Code', 'JetBrains Mono', Consolas, monospace; fill: #22d3ee; letter-spacing: 1.6px; }
+  .d { font: 400 15.5px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #a8b3c7; animation: in .8s both; }
+  .c { font: 600 12.5px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+  .e { font: 30px 'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  .glow { animation: pulse 4s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .45; } }
+  @keyframes in { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+</style>
+<rect x="1.5" y="1.5" width="557" height="257" rx="18" fill="url(#bg)"/>
+<rect class="glow" x="1.5" y="1.5" width="557" height="257" rx="18" fill="url(#gl)"/>
+<rect x="1.5" y="1.5" width="557" height="257" rx="18" fill="none" stroke="url(#bd)" stroke-width="2"/>
+<text class="e" x="30" y="66">🗣️</text>
+<text class="t" x="78" y="64">Kannada Voice Banking</text>
+<text class="tag" x="32" y="98">AI / SPEECH · SARASTRA LABS</text>
+<text class="d" x="32" y="132" style="animation-delay:0.15s">Speak a banking question in Kannada and get a spoken</text><text class="d" x="32" y="156" style="animation-delay:0.23s">Kannada answer: speech-to-text, translation, intent,</text><text class="d" x="32" y="180" style="animation-delay:0.31s">text-to-speech.</text>
+<g transform="translate(32,206)"><rect width="79" height="28" rx="14" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".45"/><circle cx="14" cy="14" r="4" fill="#a78bfa"/><text class="c" x="24" y="19">Whisper</text></g><g transform="translate(119,206)"><rect width="110" height="28" rx="14" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".45"/><circle cx="14" cy="14" r="4" fill="#22d3ee"/><text class="c" x="24" y="19">IndicTrans2</text></g><g transform="translate(237,206)"><rect width="79" height="28" rx="14" fill="#ee4c2c" fill-opacity=".12" stroke="#ee4c2c" stroke-opacity=".45"/><circle cx="14" cy="14" r="4" fill="#ee4c2c"/><text class="c" x="24" y="19">PyTorch</text></g><g transform="translate(324,206)"><rect width="117" height="28" rx="14" fill="#ffd21e" fill-opacity=".12" stroke="#ffd21e" stroke-opacity=".45"/><circle cx="14" cy="14" r="4" fill="#ffd21e"/><text class="c" x="24" y="19">Hugging Face</text></g>
+</svg>
